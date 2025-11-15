@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamentos</title>
+    <link rel="stylesheet" href="../css/agendamentosEmAndamento.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1><a href="../index.html">BARBEARIA DVBSNSKBS</a></h1>
+    <nav>
+        <a href="#" class="btn-header">Agende agora</a>
+        <a href="index.html">Início</a>
+        <a href="#">Agendamentos</a>
+        <a href="#" id="logout"><img src="../icons/logout.svg" width="26"></a>
+    </nav>
+</header>
+<main>
+    <aside class="sidebar">
+        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="user-pic" alt="Usuário">
+
+        <div style="text-align:center; margin-top:15px;">
+            <strong>Nome do usuário</strong><br>
+            <small>email@gmail.com</small><br>
+            <a href="#">✏️ Editar perfil</a>
+        </div>
+
+        <div class="side-links">
+            <a href="agendamentosEmAndamento.html" style="font-weight:bold;">AGENDAMENTOS EM ANDAMENTO</a>
+            <a href="historicoDeAgendamentos.html">HISTÓRICO DE AGENDAMENTOS</a>
+        </div>
+    </aside>
+
+    <section class="content-area">
+        <h2>AGENDAMENTOS EM ANDAMENTO</h2>
+
+        <table>
+            <tr>
+                <th>Barbeiro</th>
+                <th>Data/Hora</th>
+                <th>Serviço</th>
+                <th>Status</th>
+                <th>Atualizar</th>
+                <th>Deletar</th>
+            </tr>
+
+            <tr>
+                <td>kaique bezerra de oliveira</td>
+                <td>12/11/2025<br>13:00</td>
+                <td>corte</td>
+                <td class="status-confirmado">confirmado</td>
+                <td><span class="icon-btn">⟳</span></td>
+                <td><span class="icon-btn">🗑️</span></td>
+            </tr>
+
+            <tr>
+                <td>kaique bezerra de oliveira</td>
+                <td>12/10/2025<br>13:50</td>
+                <td>corte + barba</td>
+                <td class="status-confirmado">confirmado</td>
+                <td><span class="icon-btn">⟳</span></td>
+                <td><span class="icon-btn">🗑️</span></td>
+            </tr>
+        </table>
+    </section>
+</main>
+
+<footer>
+    <div>
+        <h3>Contatos</h3>
+        <a href="#" class="footer-btn">Ligar agora</a><br>
+        <a href="#" class="footer-btn">Instagram</a><br>
+        <a href="#" class="footer-btn">Fale conosco</a>
+    </div>
+
+    <div>
+        <h3>Endereço</h3>
+        <p>
+            Campina Grande - PB<br>
+            Bairro: Centro<br>
+            Rua dos bobos, Nº 0
+        </p>
+    </div>
+
+    <div>
+        <h3>Localização</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.231943993568!2d-35.871055024219495!3d-7.232775172890087!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7acc29b6b3f9b63%3A0x57a79c6f3b2f9a4a!2sCampina%20Grande%20-%20PB!5e0!3m2!1spt-BR!2sbr!4v1698420000000" allowfullscreen=""></iframe>
+    </div>
+</footer>
+</body>
+</html>

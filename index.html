@@ -3,24 +3,78 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Barbearia DVBSNSKES</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Barbearia DVBSNSKES — Atendimento clássico, excelência e estilo em Campina Grande - PB. Agende seu horário agora mesmo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,300;1,700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"defer></script>
+  <title>Barbearia DVBSNSKES</title>
+
 </head>
 <body>
 
   <header>
     <h1><a href="index.html">BARBEARIA DVBSNSKES</a></h1>
     <nav>
-      <a href="#" class="btn-header">Agende agora</a>
+      <a href="pages/agendamentosEmAndamento.html" class="btn-header">Agende agora</a>
       <a href="index.html">Início</a>
-      <a href="#">Fazer Login</a>
+      <a href="#" id="button-Login">Fazer Login</a>
+      <button id="btnAgendamentos"style="display:none;">Ver Agendamentos</button>
+      <button id="btnLogout" style="display:none;">Sair</button>
     </nav>
   </header>
+<dialog id="modalDeLogin">
+    <div class="modal-content">
+      <span class="close-btn" id="fecharModalLogin">&times;</span>
+      <h2>barbearia kskdk</h2>
+      <div class="Entrar">
+        <div class="lado-direito">
+            <p>Login</p>
+        </div>
+      </div>
+      <form>
+        <label>Email:</label>
+        <input type="email" placeholder="Digite seu e-mail" required id="emailLogin">
+        <label>Senha:</label>
+        <input type="password" placeholder="Digite sua senha" required id="senhaLogin">
+        <br>
+        <button class="btn-submit" type="submit">Entrar</button>
+      </form> 
+      
+      <p style="text-align:center; margin-top:10px;">
+        Não tem conta? <a id="abrirCadastro">Cadastre-se</a>
+      </p>
+  </div>
+</dialog>
+
+<dialog id="modalCadastro">
+  <div class="modal-content">
+    <span class="close-btn" id="fecharModalCadastro">&times;</span>
+
+  <h2>Cadastro</h2>
+  <form id="formCadastro">
+    <label>nome completo</label>
+    <input type="text" placeholder="Nome completo" required id="NomeCadastro">
+
+    <label>Email</label>
+    <input type="email" placeholder="Email" required id="EmailCadastro">
+
+    <label>Senha</label>
+    <input type="password" placeholder="Senha" required id="SenhaCadastro">
+
+    <button class="btn-submit" type="submit">Cadastrar</button>
+  </form>
+
+  <p>Já tem conta? <a id="fazerLogin">Fazer login</a></p>
+  </div>
+</dialog>
+
 
   <section class="poster">
     <img src="imagens/29561283-uma-cabeleireiro-com-uma-barba-dentro-uma-preto-casaco-cortes-uma-do-cliente-cabelo-gratis-foto.jpg" alt="Barbearia">
-    <a href="#" class="agendamentoBtn">Agende agora</a>
+    <a href="pages/agendamentosEmAndamento.html" class="agendamentoBtn">Agende agora</a>
   </section>
 
   <section>
@@ -85,8 +139,12 @@
     </div>
 
     <div>
-      <h3>Endereço</h3>
-      <p>Campina Grande - PB<br>Bairro: Centro<br>Rua dos barbas, Nº</p>
+        <h3>Endereço</h3>
+      <address>
+        Campina Grande - PB<br>
+        Bairro: Centro<br>
+        Rua dos barbas, Nº
+      </address>
     </div>
 
     <div>
